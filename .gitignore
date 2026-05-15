@@ -1,0 +1,42 @@
+# Virtual environments (large, recreatable)
+fine-env/
+fine-env-wsl/
+
+# Downloaded model weights (8 GB — re-download with `hf download`)
+models/
+
+# Training outputs (checkpoints + adapters — large binary files)
+outputs/
+outputs_Lora_16_Epoch_2/
+
+# Unsloth compiled cache
+unsloth_compiled_cache/
+scripts/unsloth_compiled_cache/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+data/test.txt
