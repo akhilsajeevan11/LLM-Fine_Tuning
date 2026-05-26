@@ -9,6 +9,8 @@ models/
 outputs/
 outputs_Lora_16_Epoch_2/
 
+scripts/train.pdf
+
 # Unsloth compiled cache
 unsloth_compiled_cache/
 scripts/unsloth_compiled_cache/
